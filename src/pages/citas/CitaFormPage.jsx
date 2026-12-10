@@ -23,7 +23,7 @@ import {
 // URL base de la API obtenida desde las variables de entorno
 const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:3000').replace(/\/$/, '');
 
-// Clases estéticas unificadas para enlaces con apariencia de botón (evita errores de asChild)
+// Clases unificadas para enlaces con apariencia de botón
 const btnGhost =
     'inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium text-slate-700 transition-all hover:bg-white/80 hover:text-slate-900 active:scale-[0.98]';
 const btnSecundario =
