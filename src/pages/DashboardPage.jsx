@@ -124,10 +124,10 @@ export function DashboardPage() {
 
     return (
         <div className="space-y-6">
-            {/* Encabezado de bienvenida con imagen de fondo y capa de contraste */}
+            {/* Encabezado de bienvenida con imagen de fondo compatible con GitHub Pages */}
             <div
                 className="relative overflow-hidden rounded-xl bg-cover bg-center text-white shadow-md"
-                style={{ backgroundImage: "url('/images/fondo-dashboard.webp')" }}
+                style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/fondo-dashboard.webp')` }}
             >
                 <div className="absolute inset-0 bg-linear-to-r from-slate-950/85 via-slate-900/75 to-slate-900/50" />
 
@@ -223,7 +223,6 @@ export function DashboardPage() {
                     </Card>
                 )}
             </div>
-
             {/* Listado resumido de próximas citas activas */}
             <Card className="border-slate-200 shadow-sm">
                 <CardHeader className="flex flex-row items-center justify-between">

@@ -61,11 +61,10 @@ export function Navbar() {
                 ? 'bg-white text-slate-950 shadow-sm'
                 : 'text-slate-200 hover:bg-white/15 hover:text-white'
         }`;
-
     return (
         <header
             className="sticky top-0 z-40 w-full border-b border-slate-800 bg-cover bg-center text-white"
-            style={{ backgroundImage: "url('/images/fondo-navbar.webp')" }}
+            style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/fondo-navbar.webp')` }}
         >
             {/* Capa oscura para garantizar legibilidad y contraste WCAG */}
             <div className="absolute inset-0 bg-slate-950/80 backdrop-blur-sm" />
@@ -124,7 +123,6 @@ export function Navbar() {
                     {menuAbierto ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
                 </button>
             </div>
-
             {/* Menú desplegable móvil */}
             {menuAbierto && (
                 <div className="relative z-10 lg:hidden border-t border-slate-800 bg-slate-950/95 px-4 py-3 space-y-1">

@@ -5,7 +5,7 @@ export function MainLayout() {
     return (
         <div
             className="relative min-h-screen flex flex-col bg-cover bg-center bg-fixed bg-no-repeat text-slate-900"
-            style={{ backgroundImage: "url('/images/fondo-login.webp')" }}
+            style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/fondo-login.webp')` }}
         >
             {/* Filtro blanco translúcido con desenfoque (blur) */}
             <div className="fixed inset-0 bg-white/25 backdrop-blur-sm pointer-events-none" />
@@ -17,7 +17,6 @@ export function MainLayout() {
             >
                 Saltar al contenido principal
             </a>
-
             {/* Contenido principal por encima del filtro */}
             <div className="relative z-10 flex flex-col min-h-screen">
                 <Navbar />
