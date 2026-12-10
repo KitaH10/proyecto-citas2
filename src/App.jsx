@@ -1,4 +1,4 @@
-import { BrowserRouter } from 'react-router-dom';
+import { HashRouter } from 'react-router-dom';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import { AuthProvider } from '@/context/AuthContext';
@@ -6,7 +6,7 @@ import { AppRouter } from '@/router/AppRouter';
 
 export function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <AuthProvider>
         <AppRouter />
         <ToastContainer
@@ -19,7 +19,7 @@ export function App() {
           theme="light"
         />
       </AuthProvider>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
